@@ -2,6 +2,7 @@
 .catalog-results .project-grid { grid-template-columns:minmax(0,1fr); gap:10px; }
 .pack-banner { --pack-accent:#8da9bf; border:0; border-left:5px solid var(--pack-accent); border-radius:0 7px 7px 0; background:#16171c; color:#fff; overflow:visible; }
 .pack-banner.wool2string { --pack-accent:#b29ddd; }
+.pack-banner.craftgapples { --pack-accent:#d9a441; }
 .pack-banner.flesh2leather { --pack-accent:#be8d5e; }
 .pack-banner.craftsaddles { --pack-accent:#91bb7e; }
 .pack-banner.nochatpopup { --pack-accent:#80adbf; }
